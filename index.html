@@ -1,0 +1,2486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair by Megan Essig | Balayage & Hair Color Specialist Orlando, Florida</title>
+    <meta name="description"
+        content="Megan Essig — 16 years experience in balayage, hair color, haircuts, and photo shoot styling in Orlando, FL. Former Hollywood hairstylist now serving Central Florida.">
+    <meta name="keywords"
+        content="balayage Orlando Florida, hair color Orlando, haircuts Orlando, hairstylist Orlando Florida, Megan Essig hair">
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&family=Cormorant:ital,wght@1,300;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        :root {
+            --cream: #faf8f5;
+            --ivory: #f4f0ea;
+            --pearl: #ede8df;
+            --stone: #d4cdc2;
+            --mist: #b8b0a4;
+            --taupe: #8a7f72;
+            --mocha: #5c4e42;
+            --espresso: #2d2118;
+            --ink: #1a1410;
+            --gold: #c9a96e;
+            --gold-light: #e0c898;
+            --gold-dark: #a8844a;
+            --blush: #e8ddd4;
+            --sage: #c4bfb5;
+            --accent: #7a6a58;
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--espresso);
+            font-family: 'Jost', sans-serif;
+            font-weight: 300;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            font-size: 15px;
+            line-height: 1.6
+        }
+
+        ::selection {
+            background: var(--gold-light);
+            color: var(--ink)
+        }
+
+        img {
+            display: block;
+            max-width: 100%
+        }
+
+        a {
+            text-decoration: none
+        }
+
+        /* ── NAV ── */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 5vw;
+            transition: all .5s ease;
+        }
+
+        nav.scrolled {
+            background: rgba(250, 248, 245, .96);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 1px 0 rgba(180, 165, 145, .2);
+            height: 64px;
+        }
+
+        .nav-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.15rem;
+            font-weight: 400;
+            letter-spacing: .08em;
+            color: rgba(250, 248, 245, .9);
+            transition: color .4s;
+            white-space: nowrap;
+        }
+
+        nav.scrolled .nav-logo {
+            color: var(--espresso)
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2.4rem;
+            list-style: none
+        }
+
+        .nav-links a {
+            font-size: .6rem;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+            font-weight: 400;
+            color: rgba(250, 248, 245, .65);
+            transition: color .3s;
+        }
+
+        nav.scrolled .nav-links a {
+            color: var(--taupe)
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            color: var(--gold-light)
+        }
+
+        nav.scrolled .nav-links a:hover {
+            color: var(--gold-dark)
+        }
+
+        .nav-cta {
+            background: var(--gold) !important;
+            color: var(--ink) !important;
+            padding: .4rem 1.3rem;
+            font-weight: 500 !important;
+            border-radius: 1px;
+            letter-spacing: .18em !important;
+            transition: background .3s !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--espresso) !important;
+            color: var(--cream) !important
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 8px;
+            background: none;
+            border: none
+        }
+
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 1px;
+            background: rgba(250, 248, 245, .85);
+            transition: all .35s
+        }
+
+        nav.scrolled .hamburger span {
+            background: var(--espresso)
+        }
+
+        .hamburger.open span:nth-child(1) {
+            transform: rotate(45deg) translate(4px, 4px)
+        }
+
+        .hamburger.open span:nth-child(2) {
+            opacity: 0
+        }
+
+        .hamburger.open span:nth-child(3) {
+            transform: rotate(-45deg) translate(4px, -4px)
+        }
+
+        /* ── MOBILE MENU ── */
+        .mob-menu {
+            position: fixed;
+            inset: 0;
+            z-index: 999;
+            background: var(--espresso);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            transform: translateY(-100%);
+            transition: transform .55s cubic-bezier(.77, 0, .18, 1);
+        }
+
+        .mob-menu.open {
+            transform: translateY(0)
+        }
+
+        .mob-menu a {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 300;
+            color: var(--cream);
+            letter-spacing: .06em;
+            transition: color .3s
+        }
+
+        .mob-menu a:hover {
+            color: var(--gold-light)
+        }
+
+        .mob-close {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.8rem;
+            background: none;
+            border: none;
+            color: var(--mist);
+            font-size: 1.1rem;
+            cursor: pointer
+        }
+
+        /* ── HERO ── */
+        .hero {
+            position: relative;
+            height: 100svh;
+            min-height: 600px;
+            display: flex;
+            align-items: flex-end;
+            padding: 0 5vw 8vh;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1920&q=85&auto=format&fit=crop') center 25%/cover no-repeat;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(26, 20, 16, 0.804);
+        }
+
+        /* Subtle grain texture overlay */
+        .hero-grain {
+            position: absolute;
+            inset: 0;
+            opacity: .04;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+            background-size: 180px;
+        }
+
+        .hero-content {
+            position: relative;
+            max-width: 720px
+        }
+
+        .hero-eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.4rem;
+            opacity: 0;
+            animation: riseUp .7s .2s ease forwards;
+        }
+
+        .hero-eyebrow::before {
+            content: '';
+            width: 40px;
+            height: 1px;
+            background: var(--gold);
+            opacity: .7
+        }
+
+        .hero-eyebrow span {
+            font-size: .58rem;
+            letter-spacing: .32em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            font-weight: 400
+        }
+
+        .hero-h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(3rem, 7vw, 6rem);
+            font-weight: 300;
+            line-height: .95;
+            color: var(--cream);
+            opacity: 0;
+            animation: riseUp .9s .35s ease forwards;
+        }
+
+        .hero-h1 em {
+            font-style: italic;
+            color: var(--gold-light)
+        }
+
+        .hero-sub {
+            font-size: .7rem;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: rgba(250, 248, 245, .45);
+            margin-top: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: .6rem;
+            opacity: 0;
+            animation: riseUp .7s .55s ease forwards;
+        }
+
+        .hero-sub i {
+            color: var(--gold-light);
+            font-size: .65rem
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2.4rem;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: riseUp .7s .7s ease forwards;
+        }
+
+        /* horizontal rule accent */
+        .hero-rule {
+            position: absolute;
+            bottom: 7vh;
+            right: 5vw;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: .8rem;
+            opacity: 0;
+            animation: fadeIn 1s 1s ease forwards;
+        }
+
+        .hero-rule-line {
+            width: 1px;
+            height: 80px;
+            background: linear-gradient(to bottom, transparent, var(--gold), transparent)
+        }
+
+        .hero-rule span {
+            font-size: .5rem;
+            letter-spacing: .3em;
+            text-transform: uppercase;
+            color: rgba(250, 248, 245, .35);
+            writing-mode: vertical-rl
+        }
+
+        /* ── BUTTONS ── */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: .6rem;
+            font-family: 'Jost', sans-serif;
+            font-size: .6rem;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+            font-weight: 500;
+            padding: .75rem 1.8rem;
+            transition: all .35s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-gold {
+            background: var(--gold);
+            color: var(--ink)
+        }
+
+        .btn-gold:hover {
+            background: var(--cream);
+            color: var(--espresso)
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--cream);
+            border: 1px solid rgba(250, 248, 245, .28)
+        }
+
+        .btn-outline:hover {
+            border-color: var(--gold);
+            color: var(--gold-light)
+        }
+
+        .btn-dark {
+            background: var(--espresso);
+            color: var(--cream)
+        }
+
+        .btn-dark:hover {
+            background: var(--gold);
+            color: var(--ink)
+        }
+
+        /* ── SECTION LABEL ── */
+        .sec-label {
+            display: flex;
+            align-items: center;
+            gap: .9rem;
+            margin-bottom: .7rem;
+        }
+
+        .sec-label::before {
+            content: '';
+            width: 28px;
+            height: 1px;
+            background: var(--gold);
+            flex-shrink: 0
+        }
+
+        .sec-label span {
+            font-size: .57rem;
+            letter-spacing: .28em;
+            text-transform: uppercase;
+            color: var(--gold-dark);
+            font-weight: 400
+        }
+
+        .sec-h {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(1.8rem, 3.5vw, 3rem);
+            font-weight: 300;
+            color: var(--espresso);
+            line-height: 1.1;
+        }
+
+        .sec-h em {
+            font-style: italic;
+            font-weight: 300
+        }
+
+        /* ── ABOUT ── */
+        .about {
+            background: var(--cream);
+            overflow: hidden
+        }
+
+        .about-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 7rem 5vw;
+            display: grid;
+            grid-template-columns: 1fr 1.4fr;
+            gap: 6rem;
+            align-items: center;
+        }
+
+        .about-visual {
+            position: relative
+        }
+
+        .about-img-frame {
+            position: relative;
+            aspect-ratio: 3/4;
+            max-height: 600px;
+            overflow: hidden;
+        }
+
+        .about-img-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top
+        }
+
+        /* decorative offset box */
+        .about-img-frame::before {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: -20px;
+            width: 70%;
+            height: 70%;
+            border: 1px solid var(--gold);
+            opacity: .35;
+            z-index: -1;
+        }
+
+        .about-badge {
+            position: absolute;
+            bottom: -1.5rem;
+            right: -1.5rem;
+            background: var(--espresso);
+            padding: 1.4rem 1.6rem;
+            text-align: center;
+            min-width: 120px;
+        }
+
+        .about-badge-num {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.8rem;
+            color: var(--gold);
+            line-height: 1;
+            font-weight: 300
+        }
+
+        .about-badge-txt {
+            font-size: .52rem;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: rgba(250, 248, 245, .5);
+            margin-top: .3rem
+        }
+
+        .about-body {}
+
+        .about-body .quote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.15rem;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--taupe);
+            line-height: 1.7;
+            margin: 1.2rem 0 1.6rem;
+            border-left: 2px solid var(--gold);
+            padding-left: 1.2rem;
+        }
+
+        .about-body p {
+            color: var(--mocha);
+            line-height: 1.9;
+            font-size: .88rem;
+            margin-bottom: .8rem
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin: 2rem 0 2.4rem;
+            padding: 1.8rem 0;
+            border-top: 1px solid var(--pearl);
+            border-bottom: 1px solid var(--pearl);
+        }
+
+        .stat-item {
+            text-align: center
+        }
+
+        .stat-num {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 300;
+            color: var(--gold-dark)
+        }
+
+        .stat-label {
+            font-size: .55rem;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+            color: var(--mist);
+            margin-top: .2rem
+        }
+
+        .about-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .5rem;
+            margin-bottom: 2rem
+        }
+
+        .chip {
+            font-size: .58rem;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+            font-weight: 400;
+            padding: .45rem 1rem;
+            border: 1px solid var(--pearl);
+            color: var(--taupe);
+            transition: all .25s;
+        }
+
+        .chip:hover {
+            border-color: var(--gold);
+            color: var(--gold-dark)
+        }
+
+        .chip i {
+            color: var(--gold);
+            margin-right: .4rem;
+            font-size: .65rem
+        }
+
+        .contact-inset {
+            background: var(--ivory);
+            padding: 1.4rem;
+            border-top: 2px solid var(--gold);
+            margin-bottom: 2rem;
+        }
+
+        .contact-inset h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1rem;
+            color: var(--espresso);
+            margin-bottom: .9rem;
+            font-weight: 400;
+        }
+
+        .contact-row {
+            display: flex;
+            align-items: center;
+            gap: .7rem;
+            font-size: .8rem;
+            color: var(--mocha);
+            margin-bottom: .55rem
+        }
+
+        .contact-row a {
+            color: var(--mocha);
+            transition: color .25s
+        }
+
+        .contact-row a:hover {
+            color: var(--gold-dark)
+        }
+
+        .contact-row i {
+            color: var(--gold);
+            width: 14px;
+            flex-shrink: 0
+        }
+
+        /* ── SERVICES ── */
+        .services {
+            background: var(--ivory)
+        }
+
+        .services-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 7rem 5vw
+        }
+
+        .services-head {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: end;
+            margin-bottom: 4rem;
+        }
+
+        .services-head p {
+            color: var(--taupe);
+            line-height: 1.85;
+            font-size: .88rem;
+            max-width: 420px;
+            justify-self: end
+        }
+
+        .svc-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 3px
+        }
+
+        .svc {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer
+        }
+
+        .svc img {
+            width: 100%;
+            aspect-ratio: 3/4;
+            object-fit: cover;
+            transition: transform .8s ease;
+            filter: brightness(.82)
+        }
+
+        .svc:hover img {
+            transform: scale(1.07);
+            filter: brightness(.6)
+        }
+
+        .svc-body {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.6rem 1.4rem;
+            background: linear-gradient(to top, rgba(26, 20, 16, .9) 0%, rgba(26, 20, 16, .2) 50%, transparent 100%);
+        }
+
+        .svc-cat {
+            font-size: .52rem;
+            letter-spacing: .26em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: .4rem
+        }
+
+        .svc-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            font-weight: 300;
+            color: var(--cream);
+            line-height: 1.2
+        }
+
+        .svc-detail {
+            font-size: .72rem;
+            color: rgba(250, 248, 245, .6);
+            line-height: 1.65;
+            margin-top: .5rem;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+            transition: max-height .45s ease, opacity .4s ease;
+        }
+
+        .svc:hover .svc-detail {
+            max-height: 80px;
+            opacity: 1
+        }
+
+        .svc-num {
+            position: absolute;
+            top: 1.1rem;
+            left: 1.3rem;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: .75rem;
+            font-weight: 300;
+            color: rgba(201, 169, 110, .5);
+            letter-spacing: .1em;
+        }
+
+        /* ── GALLERY ── */
+        .gal {
+            background: var(--espresso);
+            padding: 7rem 0
+        }
+
+        .gal-inner {
+            max-width: 1200px;
+            margin: 0 auto
+        }
+
+        .gal-head {
+            padding: 0 5vw 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .gal-head .sec-label::before {
+            background: var(--gold-light)
+        }
+
+        .gal-head .sec-label span {
+            color: var(--gold-light)
+        }
+
+        .gal-head .sec-h {
+            color: var(--cream)
+        }
+
+        .gal-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .5rem;
+            padding: 0 5vw 2.5rem
+        }
+
+        .gf-btn {
+            font-size: .57rem;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            font-weight: 400;
+            padding: .45rem 1.1rem;
+            border: 1px solid rgba(201, 169, 110, .2);
+            background: transparent;
+            color: rgba(250, 248, 245, .45);
+            cursor: pointer;
+            transition: all .3s;
+            font-family: 'Jost', sans-serif;
+        }
+
+        .gf-btn:hover {
+            border-color: var(--gold-light);
+            color: var(--gold-light)
+        }
+
+        .gf-btn.active {
+            background: var(--gold);
+            border-color: var(--gold);
+            color: var(--ink)
+        }
+
+        .gal-category {
+            display: none;
+            padding: 0 5vw
+        }
+
+        .gal-category.visible {
+            display: block
+        }
+
+        .gal-cat-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            font-weight: 300;
+            color: var(--cream);
+            margin-bottom: .3rem
+        }
+
+        .gal-cat-sub {
+            font-size: .68rem;
+            color: rgba(250, 248, 245, .4);
+            margin-bottom: 1.5rem;
+            letter-spacing: .05em
+        }
+
+        .gal-track {
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            scrollbar-width: none;
+            cursor: grab;
+            -webkit-overflow-scrolling: touch;
+            margin-bottom: 3.5rem;
+            padding-bottom: .5rem;
+        }
+
+        .gal-track::-webkit-scrollbar {
+            display: none
+        }
+
+        .gal-track.dragging {
+            cursor: grabbing;
+            user-select: none
+        }
+
+        .gitem {
+            flex: 0 0 auto;
+            position: relative;
+            overflow: hidden
+        }
+
+        .gitem img {
+            height: 340px;
+            width: auto;
+            object-fit: cover;
+            transition: transform .5s ease, filter .4s ease;
+            filter: brightness(.88)
+        }
+
+        .gitem:hover img {
+            filter: brightness(1.05);
+            transform: scale(1.02)
+        }
+
+        .gitem:nth-child(odd) {
+            margin-top: 28px
+        }
+
+        .gitem-tag {
+            position: absolute;
+            bottom: .7rem;
+            left: .7rem;
+            background: rgba(26, 20, 16, .6);
+            backdrop-filter: blur(8px);
+            font-size: .52rem;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: rgba(250, 248, 245, .65);
+            padding: .28rem .65rem;
+        }
+
+        /* ── TESTIMONIALS ── */
+        .testi {
+            background: var(--cream);
+            padding: 7rem 5vw
+        }
+
+        .testi-inner {
+            max-width: 1200px;
+            margin: 0 auto
+        }
+
+        .testi-head {
+            text-align: center;
+            margin-bottom: 4rem
+        }
+
+        .testi-head .sec-label {
+            justify-content: center
+        }
+
+        .tgrid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5px
+        }
+
+        .tcard {
+            background: var(--ivory);
+            padding: 2.5rem 2rem 2rem;
+            position: relative
+        }
+
+        .tcard::before {
+            content: '\201C';
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 5rem;
+            line-height: .7;
+            color: var(--gold);
+            opacity: .15;
+            position: absolute;
+            top: 1rem;
+            left: 1.4rem;
+            pointer-events: none;
+        }
+
+        .tcard-stars {
+            color: var(--gold);
+            font-size: .65rem;
+            letter-spacing: .15em;
+            margin-bottom: 1rem
+        }
+
+        .tcard-q {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1rem;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--mocha);
+            line-height: 1.75;
+        }
+
+        .tcard-who {
+            margin-top: 1.4rem;
+            font-size: .58rem;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+            color: var(--mist);
+            display: flex;
+            align-items: center;
+            gap: .6rem;
+        }
+
+        .tcard-who::before {
+            content: '';
+            display: inline-block;
+            width: 18px;
+            height: 1px;
+            background: var(--gold)
+        }
+
+        /* ── PRICING ── */
+        .pricing {
+            background: var(--ivory);
+            padding: 7rem 5vw
+        }
+
+        .pricing-inner {
+            max-width: 900px;
+            margin: 0 auto
+        }
+
+        .pricing-head {
+            text-align: center;
+            margin-bottom: 4rem
+        }
+
+        .pricing-head .sec-label {
+            justify-content: center
+        }
+
+        .pricing-head p {
+            color: var(--taupe);
+            font-size: .85rem;
+            line-height: 1.85;
+            margin-top: .8rem;
+            max-width: 480px;
+            margin-left: auto;
+            margin-right: auto
+        }
+
+        .p-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5px
+        }
+
+        .pcard {
+            background: var(--cream);
+            padding: 1.8rem 1.6rem;
+            position: relative;
+            overflow: hidden
+        }
+
+        .pcard::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--gold)
+        }
+
+        .pcard-cat {
+            font-size: .52rem;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+            color: var(--mist);
+            margin-bottom: .4rem
+        }
+
+        .pcard-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: var(--espresso);
+            margin-bottom: .4rem
+        }
+
+        .pcard-desc {
+            font-size: .75rem;
+            color: var(--taupe);
+            line-height: 1.65;
+            margin-bottom: 1rem
+        }
+
+        .pcard-price {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.6rem;
+            font-weight: 300;
+            color: var(--gold-dark)
+        }
+
+        .pricing-note {
+            text-align: center;
+            margin-top: 3rem
+        }
+
+        .pricing-note p {
+            font-size: .75rem;
+            color: var(--mist);
+            line-height: 1.8;
+            margin-bottom: .6rem
+        }
+
+        .pricing-note a {
+            color: var(--gold-dark);
+            transition: color .25s
+        }
+
+        .pricing-note a:hover {
+            color: var(--espresso)
+        }
+
+        /* ── BOOKING ── */
+        .booking {
+            background: var(--cream)
+        }
+
+        .booking-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 7rem 5vw;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: start
+        }
+
+        .bk-info {}
+
+        .bk-info .sec-h {
+            margin-top: .5rem
+        }
+
+        .bk-info>p {
+            color: var(--taupe);
+            font-size: .87rem;
+            line-height: 1.85;
+            margin: 1.2rem 0 2rem
+        }
+
+        .bk-notes {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem
+        }
+
+        .bk-note {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            font-size: .78rem;
+            color: var(--taupe);
+            line-height: 1.6
+        }
+
+        .bk-note-icon {
+            width: 34px;
+            height: 34px;
+            background: var(--ivory);
+            border: 1px solid var(--pearl);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .bk-note-icon i {
+            color: var(--gold);
+            font-size: .75rem
+        }
+
+        .bk-img {
+            margin-top: 2.5rem;
+            aspect-ratio: 4/3;
+            overflow: hidden;
+            position: relative
+        }
+
+        .bk-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(.85)
+        }
+
+        .bk-img::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(201, 169, 110, .08), transparent)
+        }
+
+        .bk-form-wrap {
+            background: var(--espresso);
+            padding: 2.8rem 2.4rem
+        }
+
+        .bk-form-wrap h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--cream);
+            margin-bottom: 1.8rem;
+            letter-spacing: .03em;
+        }
+
+        .fl {
+            display: block;
+            font-size: .55rem;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+            color: rgba(250, 248, 245, .38);
+            margin-bottom: .4rem
+        }
+
+        .ff {
+            width: 100%;
+            background: rgba(255, 255, 255, .04);
+            border: none;
+            border-bottom: 1px solid rgba(201, 169, 110, .2);
+            color: var(--cream);
+            padding: .65rem 0;
+            font-family: 'Jost', sans-serif;
+            font-size: .85rem;
+            font-weight: 300;
+            outline: none;
+            transition: border-color .3s;
+            border-radius: 0;
+            -webkit-appearance: none;
+            appearance: none;
+            margin-bottom: 1.4rem;
+        }
+
+        .ff::placeholder {
+            color: rgba(250, 248, 245, .2)
+        }
+
+        .ff:focus {
+            border-color: var(--gold)
+        }
+
+        .ff option {
+            background: var(--espresso);
+            color: var(--cream)
+        }
+
+        .fr {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem
+        }
+
+        textarea.ff {
+            resize: none;
+            min-height: 80px;
+            border: 1px solid rgba(201, 169, 110, .2);
+            padding: .65rem .8rem;
+            background: rgba(255, 255, 255, .03)
+        }
+
+        textarea.ff:focus {
+            border-color: var(--gold)
+        }
+
+        .fsub {
+            width: 100%;
+            background: var(--gold);
+            color: var(--ink);
+            border: none;
+            padding: .85rem;
+            font-family: 'Jost', sans-serif;
+            font-size: .6rem;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all .3s;
+            margin-top: .6rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: .6rem;
+        }
+
+        .fsub:hover {
+            background: var(--cream)
+        }
+
+        .fsuccess {
+            display: none;
+            text-align: center;
+            padding: 3.5rem 2rem
+        }
+
+        .fsuccess i {
+            font-size: 2rem;
+            color: var(--gold);
+            display: block;
+            margin-bottom: 1.2rem
+        }
+
+        .fsuccess h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            font-weight: 300;
+            font-style: italic;
+            color: var(--cream);
+            margin-bottom: .7rem
+        }
+
+        .fsuccess p {
+            font-size: .78rem;
+            color: rgba(250, 248, 245, .4);
+            line-height: 1.7
+        }
+
+        /* ── CONTACT STRIP ── */
+        .cstrip {
+            background: var(--espresso);
+            padding: 1.6rem 5vw;
+            display: flex;
+            gap: 3rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            border-top: 1px solid rgba(201, 169, 110, .08);
+        }
+
+        .ci {
+            display: flex;
+            align-items: center;
+            gap: .7rem;
+            font-size: .7rem;
+            color: rgba(250, 248, 245, .4);
+            transition: color .3s
+        }
+
+        .ci:hover {
+            color: var(--gold-light)
+        }
+
+        .ci i {
+            color: var(--gold);
+            font-size: .75rem
+        }
+
+        /* ── FOOTER ── */
+        footer {
+            background: var(--ink);
+            padding: 4rem 5vw 1.5rem;
+            display: grid;
+            grid-template-columns: 1.6fr 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .ft-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            color: var(--cream);
+            letter-spacing: .05em;
+            font-weight: 300
+        }
+
+        .ft-desc {
+            font-size: .72rem;
+            color: rgba(250, 248, 245, .28);
+            line-height: 1.85;
+            margin-top: .8rem;
+            max-width: 340px
+        }
+
+        .ft-soc {
+            display: flex;
+            gap: .6rem;
+            margin-top: 1.5rem
+        }
+
+        .ft-soc a {
+            width: 32px;
+            height: 32px;
+            border: 1px solid rgba(250, 248, 245, .1);
+            color: rgba(250, 248, 245, .3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .72rem;
+            transition: all .3s;
+        }
+
+        .ft-soc a:hover {
+            border-color: var(--gold);
+            color: var(--gold)
+        }
+
+        .ft-col h4 {
+            font-size: .55rem;
+            letter-spacing: .28em;
+            text-transform: uppercase;
+            color: var(--gold-dark);
+            margin-bottom: 1rem
+        }
+
+        .ft-col ul {
+            list-style: none
+        }
+
+        .ft-col li+li {
+            margin-top: .5rem
+        }
+
+        .ft-col a {
+            font-size: .75rem;
+            color: rgba(250, 248, 245, .3);
+            transition: color .3s
+        }
+
+        .ft-col a:hover {
+            color: var(--gold-light)
+        }
+
+        .ft-bar {
+            background: var(--ink);
+            border-top: 1px solid rgba(250, 248, 245, .05);
+            text-align: center;
+            padding: 1.2rem 5vw;
+            font-size: .58rem;
+            color: rgba(250, 248, 245, .18);
+            letter-spacing: .12em;
+        }
+
+        /* ── ANIMATIONS ── */
+        @keyframes riseUp {
+            from {
+                opacity: 0;
+                transform: translateY(22px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0
+            }
+
+            to {
+                opacity: 1
+            }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity .8s ease, transform .8s ease
+        }
+
+        .reveal.in {
+            opacity: 1;
+            transform: translateY(0)
+        }
+
+        /* ── RESPONSIVE ── */
+        @media(max-width:1100px) {
+            .about-inner {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+                padding: 5rem 5vw
+            }
+
+            .about-img-frame {
+                max-height: 480px;
+                max-width: 420px
+            }
+
+            .booking-inner {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+                padding: 5rem 5vw
+            }
+
+            footer {
+                grid-template-columns: 1fr 1fr;
+                gap: 2.5rem
+            }
+
+            .svc-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+
+        @media(max-width:900px) {
+            .services-head {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                margin-bottom: 3rem
+            }
+
+            .services-head p {
+                justify-self: start
+            }
+
+            .tgrid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .p-grid {
+                grid-template-columns: 1fr
+            }
+        }
+
+        @media(max-width:768px) {
+            nav {
+                padding: 0 1.4rem;
+                height: 60px
+            }
+
+            nav.scrolled {
+                height: 56px
+            }
+
+            .nav-links {
+                display: none
+            }
+
+            .hamburger {
+                display: flex
+            }
+
+            .hero-rule {
+                display: none
+            }
+
+            .about-inner,
+            .booking-inner,
+            .services-inner {
+                padding: 4.5rem 1.4rem
+            }
+
+            .gal-inner {
+                padding: 0
+            }
+
+            .gal-head,
+            .gal-filters,
+            .gal-category {
+                padding-left: 1.4rem;
+                padding-right: 1.4rem
+            }
+
+            .testi,
+            .pricing {
+                padding: 4.5rem 1.4rem
+            }
+
+            .tgrid {
+                grid-template-columns: 1fr
+            }
+
+            .booking-inner {
+                gap: 3rem
+            }
+
+            .bk-form-wrap {
+                padding: 2rem 1.4rem
+            }
+
+            footer {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 3.5rem 1.4rem 1.5rem
+            }
+
+            .cstrip {
+                gap: 1.2rem;
+                justify-content: flex-start;
+                padding: 1.4rem 1.4rem
+            }
+
+            .about-stats {
+                grid-template-columns: repeat(3, 1fr)
+            }
+
+            .fr {
+                grid-template-columns: 1fr
+            }
+
+            .about-badge {
+                right: -1rem;
+                bottom: -1rem
+            }
+        }
+
+        @media(max-width:520px) {
+            .svc-grid {
+                grid-template-columns: 1fr
+            }
+
+            .hero-ctas {
+                flex-direction: column
+            }
+
+            .btn {
+                justify-content: center;
+                width: 100%;
+                max-width: 280px
+            }
+
+            .p-grid {
+                grid-template-columns: 1fr
+            }
+
+            .tgrid {
+                grid-template-columns: 1fr
+            }
+
+            .about-img-frame::before {
+                display: none
+            }
+
+            .hero-h1 {
+                font-size: clamp(2.6rem, 10vw, 4rem)
+            }
+
+            .services-inner {
+                padding: 4rem 1.4rem
+            }
+
+            .booking-inner {
+                padding: 4rem 1.4rem
+            }
+
+            .about-stats {
+                grid-template-columns: 1fr 1fr 1fr
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Mobile Menu -->
+    <div class="mob-menu" id="mobMenu" aria-hidden="true" aria-label="Mobile navigation menu">
+        <button class="mob-close" id="mobClose" aria-label="Close mobile menu"><i class="fas fa-times"></i></button>
+        <a href="#about" class="mob-link">About</a>
+        <a href="#services" class="mob-link">Services</a>
+        <a href="#gallery" class="mob-link">Portfolio</a>
+        <a href="#testimonials" class="mob-link">Reviews</a>
+        <a href="#pricing" class="mob-link">Pricing</a>
+        <a href="#booking" class="mob-link">Book Now</a>
+    </div>
+
+    <!-- Nav -->
+    <nav id="navbar">
+        <a href="#" class="nav-logo">Hair by Megan Essig</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Portfolio</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#booking" class="nav-cta">Book Now</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobMenu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-grain"></div>
+        <div class="hero-content">
+            <div class="hero-eyebrow"><span>Orlando, Florida &nbsp;·&nbsp; Hairstylist</span></div>
+            <h1 class="hero-h1">Hair that<br>tells your<br><em>story.</em></h1>
+            <div class="hero-sub"><i class="fas fa-map-marker-alt"></i> Serving Orlando &amp; Central Florida</div>
+            <div class="hero-ctas">
+                <a href="#booking" class="btn btn-gold"><i class="far fa-calendar-alt"></i>&nbsp; Book Appointment</a>
+                <a href="#gallery" class="btn btn-outline">View Portfolio</a>
+            </div>
+        </div>
+        <div class="hero-rule">
+            <div class="hero-rule-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about reveal" id="about">
+        <div class="about-inner">
+            <div class="about-visual reveal">
+                <div class="about-img-frame">
+                    <img src="Megan.png" alt="Megan Essig — Professional Hairstylist Orlando Florida" loading="lazy">
+                </div>
+                <div class="about-badge">
+                    <div class="about-badge-num">16</div>
+                    <div class="about-badge-txt">Years<br>Experience</div>
+                </div>
+            </div>
+            <div class="about-body reveal">
+                <div class="sec-label"><span>Meet Megan</span></div>
+                <h2 class="sec-h">The artist<br>behind the <em>chair</em></h2>
+                <blockquote class="quote">"Beauty is not only seen by the naked eye — it is also felt within us."
+                </blockquote>
+                <p>In Megan's 16 years of enhancing beauty, she has had the pleasure of working with models and actors
+                    on set and clients behind the chair in Hollywood, CA, Auckland, New Zealand, Salt Lake City, UT
+                    &amp; now Orlando, FL.</p>
+                <p>Specializing in balayage hair color, expert haircuts, makeover transformations, and photo shoot
+                    styling for any occasion.</p>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-num">16+</div>
+                        <div class="stat-label">Years</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">4</div>
+                        <div class="stat-label">Cities</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num">∞</div>
+                        <div class="stat-label">Clients</div>
+                    </div>
+                </div>
+
+                <div class="about-chips">
+                    <div class="chip"><i class="fas fa-palette"></i>Balayage Specialist</div>
+                    <div class="chip"><i class="fas fa-cut"></i>Precision Cuts</div>
+                    <div class="chip"><i class="fas fa-tint"></i>Hair Color Expert</div>
+                    <div class="chip"><i class="fas fa-camera"></i>Photo Shoot Styling</div>
+                    <div class="chip"><i class="fas fa-star"></i>Event Styling</div>
+                    <div class="chip"><i class="fas fa-magic"></i>Makeovers</div>
+                </div>
+
+                <div class="contact-inset">
+                    <h4>Contact &amp; Location</h4>
+                    <div class="contact-row"><i class="fas fa-phone"></i><a href="tel:4079271927">407-927-1927</a></div>
+                    <div class="contact-row"><i class="fas fa-envelope"></i><a
+                            href="mailto:meganessig1@gmail.com">meganessig1@gmail.com</a></div>
+                    <div class="contact-row"><i class="fas fa-map-marker-alt"></i>1235 N. Orange Ave. St 201, Orlando,
+                        FL 32804</div>
+                </div>
+                <a href="#booking" class="btn btn-dark"><i class="far fa-calendar-alt"></i>&nbsp; Schedule Your
+                    Transformation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="services-inner">
+            <div class="services-head">
+                <div class="reveal">
+                    <div class="sec-label"><span>What I Offer</span></div>
+                    <h2 class="sec-h">Hair Services &amp;<br><em>Specialties</em></h2>
+                </div>
+                <p class="reveal">From everyday beauty to high-fashion editorial, every appointment is tailored to your
+                    hair's unique needs — professional balayage, color, and precision cuts in Orlando, Florida.</p>
+            </div>
+            <div class="svc-grid" id="servicesGrid">
+                <div style="text-align: center; padding: 3rem; color: var(--taupe); grid-column: 1/-1;">
+                    <i class="fas fa-spinner fa-spin" style="font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <p>Loading services...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gal" id="gallery">
+        <div class="gal-inner">
+            <div class="gal-head">
+                <div class="reveal">
+                    <div class="sec-label"><span>Portfolio</span></div>
+                    <h2 class="sec-h">Work <em>Categories</em></h2>
+                </div>
+            </div>
+            <div class="gal-filters" id="galleryFilters">
+                <!-- Filters will be populated dynamically -->
+            </div>
+            <div id="galleryCategories">
+                <!-- Categories will be populated dynamically -->
+                <div style="text-align: center; padding: 3rem; color: var(--gold);">
+                    <i class="fas fa-spinner fa-spin" style="font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <p>Loading portfolio...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testi" id="testimonials">
+        <div class="testi-inner">
+            <div class="testi-head reveal">
+                <div class="sec-label"><span>Client Love</span></div>
+                <h2 class="sec-h" style="margin-top:.5rem">What clients <em>say</em></h2>
+            </div>
+            <div class="tgrid">
+                <div class="tcard reveal">
+                    <div class="tcard-stars">★★★★★</div>
+                    <p class="tcard-q">"Megan is incredibly talented and truly listens to what you want. I've never left
+                        her chair feeling anything less than amazing. She's become my go-to."</p>
+                    <div class="tcard-who">Sarah M. — Orlando, FL</div>
+                </div>
+                <div class="tcard reveal">
+                    <div class="tcard-stars">★★★★★</div>
+                    <p class="tcard-q">"I had my extensions done by Megan and they look completely natural. She takes
+                        her time, explains everything, and the results speak for themselves."</p>
+                    <div class="tcard-who">Jessica R. — Florida</div>
+                </div>
+                <div class="tcard reveal">
+                    <div class="tcard-stars">★★★★★</div>
+                    <p class="tcard-q">"I moved to Orlando and found Megan online. Best decision I've made. She's
+                        professional, warm, and her eye for hair is unmatched. I will not go anywhere else."</p>
+                    <div class="tcard-who">Amanda K. — New Client</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+        <div class="pricing-inner">
+            <div class="pricing-head reveal">
+                <div class="sec-label"><span>Investment</span></div>
+                <h2 class="sec-h">Transparent <em>Pricing</em></h2>
+                <p id="pricingDescription">Loading pricing information...</p>
+            </div>
+            <div class="p-grid reveal" id="pricingGrid">
+                <div style="text-align: center; padding: 3rem; color: var(--taupe); grid-column: 1/-1;">
+                    <i class="fas fa-spinner fa-spin" style="font-size: 2rem; margin-bottom: 1rem;"></i>
+                    <p>Loading pricing...</p>
+                </div>
+            </div>
+            <div class="pricing-note reveal" id="pricingNote">
+                <p>Loading contact information...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking -->
+    <section class="booking" id="booking">
+        <div class="booking-inner">
+            <div class="bk-info reveal">
+                <div class="sec-label"><span>Reserve Your Seat</span></div>
+                <h2 class="sec-h">Book an<br><em>Appointment</em></h2>
+                <p>Fill out the form and I'll confirm your appointment within 24 hours. You'll receive an email
+                    confirmation plus a reminder 48 hours before your visit.</p>
+                <div class="bk-notes">
+                    <div class="bk-note">
+                        <div class="bk-note-icon"><i class="fas fa-calendar-check"></i></div>
+                        <span>Available Tuesday – Saturday</span>
+                    </div>
+                    <div class="bk-note">
+                        <div class="bk-note-icon"><i class="fas fa-envelope"></i></div>
+                        <span>Email confirmation sent instantly</span>
+                    </div>
+                    <div class="bk-note">
+                        <div class="bk-note-icon"><i class="fas fa-info-circle"></i></div>
+                        <span>Consultation required for extensions &amp; production bookings</span>
+                    </div>
+                </div>
+                <div class="bk-img">
+                    <img src="balayage.jpg" alt="Megan Essig hairstylist Orlando" loading="lazy">
+                </div>
+            </div>
+
+            <div class="bk-form-wrap reveal">
+                <div id="bkForm">
+                    <h3>Your details</h3>
+                    <div class="fr">
+                        <div><label class="fl" for="ff-fn">First Name</label><input class="ff" type="text" id="ff-fn"
+                                placeholder="Jane" required></div>
+                        <div><label class="fl" for="ff-ln">Last Name</label><input class="ff" type="text" id="ff-ln"
+                                placeholder="Doe" required></div>
+                    </div>
+                    <label class="fl" for="ff-em">Email Address</label>
+                    <input class="ff" type="email" id="ff-em" placeholder="you@email.com" required>
+                    <label class="fl" for="ff-ph">Phone Number</label>
+                    <input class="ff" type="tel" id="ff-ph" placeholder="+1 (407) 000-0000">
+                    <label class="fl" for="ff-sv">Service Requested</label>
+                    <select class="ff" id="ff-sv" required>
+                        <option value="" disabled selected>Loading services...</option>
+                    </select>
+                    <div class="fr">
+                        <div><label class="fl" for="ff-dt">Preferred Date</label><input class="ff" type="date"
+                                id="ff-dt" required></div>
+                        <div>
+                            <label class="fl" for="ff-tm">Preferred Time</label>
+                            <select class="ff" id="ff-tm">
+                                <option value="" disabled selected>Choose</option>
+                                <option>9:00 AM</option>
+                                <option>10:00 AM</option>
+                                <option>11:00 AM</option>
+                                <option>12:00 PM</option>
+                                <option>1:00 PM</option>
+                                <option>2:00 PM</option>
+                                <option>3:00 PM</option>
+                                <option>4:00 PM</option>
+                                <option>5:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <label class="fl" for="ff-nt">Tell Megan About Your Hair &amp; Goals</label>
+                    <textarea class="ff" id="ff-nt"
+                        placeholder="Current hair, desired look, inspiration images..."></textarea>
+                    <button type="button" class="fsub" onclick="doSubmit()">Request Appointment &nbsp;<i
+                            class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="fsuccess" id="bkSuccess">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>You're all set!</h3>
+                    <p>Megan will confirm your appointment within 24 hours via email. Keep an eye on your inbox!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Strip -->
+    <div class="cstrip">
+        <a href="tel:4079271927" class="ci"><i class="fas fa-phone"></i>407-927-1927</a>
+        <a href="mailto:meganessig1@gmail.com" class="ci"><i class="fas fa-envelope"></i>meganessig1@gmail.com</a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" class="ci"><i
+                class="fab fa-instagram"></i>@hairbymeganessig</a>
+        <span class="ci"><i class="fas fa-map-marker-alt"></i>Orlando, Florida</span>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div>
+            <div class="ft-logo">Hair by Megan Essig</div>
+            <p class="ft-desc">Orlando-based hairstylist specializing in behind-the-chair services, extensions, beauty,
+                editorial &amp; commercial hair artistry. Accepting new clients.</p>
+            <div class="ft-soc">
+                <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://www.pinterest.com" target="_blank" rel="noopener" aria-label="Pinterest"><i
+                        class="fab fa-pinterest-p"></i></a>
+            </div>
+        </div>
+        <div class="ft-col">
+            <h4>Navigate</h4>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Portfolio</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#booking">Book Now</a></li>
+            </ul>
+        </div>
+        <div class="ft-col">
+            <h4>Services</h4>
+            <ul>
+                <li><a href="#services">Behind the Chair</a></li>
+                <li><a href="#services">Extensions</a></li>
+                <li><a href="#services">Beauty &amp; Events</a></li>
+                <li><a href="#services">Editorial</a></li>
+                <li><a href="#services">Commercial</a></li>
+            </ul>
+        </div>
+    </footer>
+    <div class="ft-bar">© 2025 Hair by Megan Essig · All Rights Reserved · Orlando, Florida</div>
+
+    <script>
+        // NAV SCROLL
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', scrollY > 60));
+
+        // REVEAL
+        const obs = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) x.target.classList.add('in') }), { threshold: .08 });
+        document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+        // MOBILE MENU
+        const hamburger = document.getElementById('hamburger');
+        const mobMenu = document.getElementById('mobMenu');
+        const mobClose = document.getElementById('mobClose');
+        const navLinks = document.querySelectorAll('.nav-links');
+        const body = document.body;
+        
+        const openMob = () => { 
+            mobMenu.classList.add('open'); 
+            hamburger.classList.add('open'); 
+            body.style.overflow = 'hidden';
+            // Ensure ARIA attributes
+            hamburger.setAttribute('aria-expanded', 'true');
+            mobMenu.setAttribute('aria-hidden', 'false');
+        };
+        
+        const closeMob = () => { 
+            mobMenu.classList.remove('open'); 
+            hamburger.classList.remove('open'); 
+            body.style.overflow = '';
+            // Ensure ARIA attributes
+            hamburger.setAttribute('aria-expanded', 'false');
+            mobMenu.setAttribute('aria-hidden', 'true');
+        };
+        
+        // Toggle menu on hamburger click
+        hamburger.addEventListener('click', (e) => {
+            e.preventDefault();
+            if (mobMenu.classList.contains('open')) {
+                closeMob();
+            } else {
+                openMob();
+            }
+        });
+        
+        // Close menu on close button click
+        mobClose.addEventListener('click', closeMob);
+        
+        // Close menu when clicking on links
+        document.querySelectorAll('.mob-link').forEach(link => {
+            link.addEventListener('click', closeMob);
+        });
+        
+        // Close menu when clicking outside (for touch devices)
+        document.addEventListener('click', (e) => {
+            if (mobMenu.classList.contains('open') && 
+                !mobMenu.contains(e.target) && 
+                !hamburger.contains(e.target)) {
+                closeMob();
+            }
+        });
+        
+        // Close menu on escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && mobMenu.classList.contains('open')) {
+                closeMob();
+            }
+        });
+        
+        // Handle window resize - close mobile menu if switching to desktop view
+        let resizeTimer;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => {
+                if (window.innerWidth > 768 && mobMenu.classList.contains('open')) {
+                    closeMob();
+                }
+            }, 250);
+        });
+        
+        // Ensure proper focus management
+        hamburger.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                hamburger.click();
+            }
+        });
+
+        // DRAG SCROLL
+        document.querySelectorAll('.gal-track').forEach(track => {
+            let drag = false, sx, sl;
+            track.addEventListener('mousedown', e => { drag = true; track.classList.add('dragging'); sx = e.pageX - track.offsetLeft; sl = track.scrollLeft });
+            document.addEventListener('mouseup', () => { drag = false; track.classList.remove('dragging') });
+            track.addEventListener('mousemove', e => { if (!drag) return; e.preventDefault(); track.scrollLeft = sl - (e.pageX - track.offsetLeft - sx) * 1.3 });
+        });
+
+        // GALLERY FILTERS
+        const filterBtns = document.querySelectorAll('.gf-btn');
+        const categories = document.querySelectorAll('.gal-category');
+        filterBtns.forEach(btn => btn.addEventListener('click', () => {
+            filterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            const f = btn.dataset.filter;
+            categories.forEach(cat => {
+                if (f === 'all' || cat.dataset.category === f) {
+                    cat.style.display = 'block'; cat.style.opacity = '0'; cat.style.transition = 'opacity .4s ease';
+                    requestAnimationFrame(() => cat.style.opacity = '1');
+                } else { cat.style.display = 'none' }
+            });
+        }));
+
+        // DATE MIN
+        const d = document.getElementById('ff-dt');
+        const n = new Date();
+        d.min = `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}-${String(n.getDate()).padStart(2, '0')}`;
+
+        // API CONFIG
+        const API_BASE = 'api/';
+        
+        // Load services dynamically
+        async function loadServices() {
+            try {
+                const response = await fetch(API_BASE + 'book_appointment.php?action=services');
+                const result = await response.json();
+                if (result.success) {
+                    const select = document.getElementById('ff-sv');
+                    select.innerHTML = '<option value="" disabled selected>Select a service</option>';
+                    
+                    for (const [category, services] of Object.entries(result.data)) {
+                        const optgroup = document.createElement('optgroup');
+                        optgroup.label = category;
+                        services.forEach(service => {
+                            const option = document.createElement('option');
+                            option.value = service.name;
+                            option.textContent = `${service.name} - ${service.price}`;
+                            option.dataset.duration = service.duration;
+                            option.dataset.description = service.description;
+                            optgroup.appendChild(option);
+                        });
+                        select.appendChild(optgroup);
+                    }
+                }
+            } catch (error) {
+                console.error('Error loading services:', error);
+            }
+        }
+
+        // Load portfolio dynamically
+        async function loadPortfolio() {
+            try {
+                const response = await fetch(API_BASE + 'get_portfolio.php');
+                const result = await response.json();
+                if (result.success && result.data.length > 0) {
+                    updatePortfolioDisplay(result.data);
+                } else {
+                    // Show empty state
+                    document.getElementById('galleryCategories').innerHTML = `
+                        <div style="text-align: center; padding: 4rem 2rem; color: var(--gold);">
+                            <i class="fas fa-images" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.5;"></i>
+                            <h3 style="margin-bottom: 1rem;">Portfolio Coming Soon</h3>
+                            <p style="opacity: 0.7;">Our portfolio is being updated. Check back soon to see our latest work!</p>
+                        </div>
+                    `;
+                    document.getElementById('galleryFilters').innerHTML = '';
+                }
+            } catch (error) {
+                console.error('Error loading portfolio:', error);
+                document.getElementById('galleryCategories').innerHTML = `
+                    <div style="text-align: center; padding: 4rem 2rem; color: var(--gold);">
+                        <i class="fas fa-exclamation-triangle" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                        <h3 style="margin-bottom: 1rem;">Unable to Load Portfolio</h3>
+                        <p style="opacity: 0.7;">Please refresh the page or try again later.</p>
+                    </div>
+                `;
+                document.getElementById('galleryFilters').innerHTML = '';
+            }
+        }
+        
+        function updatePortfolioDisplay(items) {
+            // Group by category
+            const grouped = {};
+            items.forEach(item => {
+                const cat = item.category || 'Uncategorized';
+                if (!grouped[cat]) {
+                    grouped[cat] = [];
+                }
+                grouped[cat].push(item);
+            });
+            
+            const categories = Object.keys(grouped);
+            
+            // Update filters
+            const filterContainer = document.getElementById('galleryFilters');
+            filterContainer.innerHTML = '';
+            
+            // Add "All" button first
+            const allButton = document.createElement('button');
+            allButton.className = 'gf-btn active';
+            allButton.dataset.filter = 'all';
+            allButton.textContent = 'All';
+            filterContainer.appendChild(allButton);
+            
+            // Add category buttons
+            categories.forEach((category, index) => {
+                const btn = document.createElement('button');
+                btn.className = 'gf-btn';
+                btn.dataset.filter = category.toLowerCase().replace(/\s+/g, '-');
+                btn.textContent = category;
+                filterContainer.appendChild(btn);
+            });
+            
+            // Update gallery categories container
+            const categoriesContainer = document.getElementById('galleryCategories');
+            categoriesContainer.innerHTML = '';
+            
+            // Create category sections
+            categories.forEach((category, index) => {
+                const categorySlug = category.toLowerCase().replace(/\s+/g, '-');
+                const catEl = document.createElement('div');
+                catEl.className = 'gal-category visible';
+                catEl.dataset.category = categorySlug;
+                catEl.style.display = index === 0 ? 'block' : 'none';
+                
+                catEl.innerHTML = `
+                    <div class="gal-cat-title">${category}</div>
+                    <div class="gal-cat-sub">Portfolio work</div>
+                    <div class="gal-track">
+                            ${grouped[category].map(item => `
+                                <div class="gitem">
+                                    <img src="${item.image_path.startsWith('http') ? item.image_path : '../' + item.image_path}" alt="${item.alt_text || item.title}" loading="lazy">
+                                    <div class="gitem-tag">${item.title}</div>
+                                </div>
+                            `).join('')}
+                        </div>
+                `;
+                
+                categoriesContainer.appendChild(catEl);
+            });
+            
+            // Re-attach filter event listeners
+            const filterBtns = document.querySelectorAll('.gf-btn');
+            const categoryEls = document.querySelectorAll('.gal-category');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    
+                    const filter = btn.dataset.filter;
+                    
+                    categoryEls.forEach(cat => {
+                        if (filter === 'all' || cat.dataset.category === filter) {
+                            cat.style.display = 'block';
+                            cat.style.opacity = '0';
+                            cat.style.transition = 'opacity .4s ease';
+                            requestAnimationFrame(() => cat.style.opacity = '1');
+                        } else {
+                            cat.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        }
+
+        // FORM SUBMIT
+        async function doSubmit() {
+            const v = [
+                document.getElementById('ff-fn').value.trim(),
+                document.getElementById('ff-em').value.trim(),
+                document.getElementById('ff-sv').value,
+                document.getElementById('ff-dt').value
+            ];
+            if (v.some(x => !x)) {
+                const b = document.querySelector('.fsub'); const o = b.innerHTML;
+                b.innerHTML = 'Please fill all required fields'; b.style.background = '#8b2020';
+                setTimeout(() => { b.innerHTML = o; b.style.background = '' }, 2500); return;
+            }
+            
+            const btn = document.querySelector('.fsub');
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting...';
+            btn.disabled = true;
+            
+            // Convert time to 24-hour format
+            const timeSelect = document.getElementById('ff-tm');
+            let timeValue = timeSelect.value;
+            if (timeValue) {
+                const [time, period] = timeValue.split(' ');
+                let [hours, minutes] = time.split(':');
+                hours = parseInt(hours);
+                if (period === 'PM' && hours !== 12) hours += 12;
+                if (period === 'AM' && hours === 12) hours = 0;
+                timeValue = `${String(hours).padStart(2, '0')}:${minutes || '00'}:00`;
+            }
+            
+            const formData = {
+                client_name: document.getElementById('ff-fn').value.trim() + ' ' + document.getElementById('ff-ln').value.trim(),
+                client_email: document.getElementById('ff-em').value.trim(),
+                client_phone: document.getElementById('ff-ph').value.trim(),
+                service: document.getElementById('ff-sv').value,
+                date: document.getElementById('ff-dt').value,
+                time: timeValue || '10:00:00',
+                notes: document.getElementById('ff-nt').value.trim()
+            };
+            
+            try {
+                const response = await fetch(API_BASE + 'book_appointment.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    document.getElementById('bkForm').style.display = 'none';
+                    document.getElementById('bkSuccess').style.display = 'block';
+                } else {
+                    btn.innerHTML = 'Error: ' + (result.error || 'Please try again');
+                    btn.style.background = '#8b2020';
+                    setTimeout(() => { 
+                        btn.innerHTML = 'Request Appointment <i class="fas fa-arrow-right"></i>'; 
+                        btn.style.background = '';
+                        btn.disabled = false;
+                    }, 3000);
+                }
+            } catch (error) {
+                console.error('Submission error:', error);
+                btn.innerHTML = 'Error submitting. Please try again.';
+                btn.style.background = '#8b2020';
+                setTimeout(() => { 
+                    btn.innerHTML = 'Request Appointment <i class="fas fa-arrow-right"></i>'; 
+                    btn.style.background = '';
+                    btn.disabled = false;
+                }, 3000);
+            }
+        }
+
+        // Load services dynamically
+        async function loadServices() {
+            try {
+                const response = await fetch(API_BASE + 'book_appointment.php?action=services');
+                const result = await response.json();
+                if (result.success) {
+                    updateServicesDisplay(result.data);
+                    updateBookingFormServices(result.data);
+                    updatePricingDisplay(result.data);
+                } else {
+                    document.getElementById('servicesGrid').innerHTML = `
+                        <div style="text-align: center; padding: 4rem 2rem; color: var(--taupe); grid-column: 1/-1;">
+                            <i class="fas fa-cut" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.5;"></i>
+                            <h3 style="margin-bottom: 1rem;">Services Coming Soon</h3>
+                            <p style="opacity: 0.7;">Our service list is being updated. Please contact us directly for appointments.</p>
+                        </div>
+                    `;
+                }
+            } catch (error) {
+                console.error('Error loading services:', error);
+                document.getElementById('servicesGrid').innerHTML = `
+                    <div style="text-align: center; padding: 4rem 2rem; color: var(--taupe); grid-column: 1/-1;">
+                        <i class="fas fa-exclamation-triangle" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                        <h3 style="margin-bottom: 1rem;">Unable to Load Services</h3>
+                        <p style="opacity: 0.7;">Please refresh the page or contact us directly.</p>
+                    </div>
+                `;
+            }
+        }
+
+        function updateServicesDisplay(servicesByCategory) {
+            const servicesGrid = document.getElementById('servicesGrid');
+            let html = '';
+            let serviceNum = 1;
+
+            Object.entries(servicesByCategory).forEach(([category, services]) => {
+                services.slice(0, 2).forEach(service => {
+                    html += `
+                        <div class="svc reveal">
+                            <div class="svc-body">
+                                <div class="svc-num">${String(serviceNum).padStart(2, '0')}</div>
+                                <div class="svc-cat">${category}</div>
+                                <div class="svc-name">${service.name}</div>
+                                <div class="svc-detail">${service.description || 'Professional service tailored to your needs.'}</div>
+                                <div class="svc-price">$${service.price}</div>
+                            </div>
+                        </div>
+                    `;
+                    serviceNum++;
+                });
+            });
+
+            if (html) {
+                servicesGrid.innerHTML = html;
+            } else {
+                servicesGrid.innerHTML = `
+                    <div style="text-align: center; padding: 4rem 2rem; color: var(--taupe); grid-column: 1/-1;">
+                        <i class="fas fa-cut" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.5;"></i>
+                        <h3 style="margin-bottom: 1rem;">No Services Available</h3>
+                        <p style="opacity: 0.7;">Check back soon for our updated service menu.</p>
+                    </div>
+                `;
+            }
+        }
+
+        function updateBookingFormServices(servicesByCategory) {
+            const serviceSelect = document.getElementById('ff-sv');
+            serviceSelect.innerHTML = '<option value="" disabled selected>Select a service</option>';
+
+            Object.entries(servicesByCategory).forEach(([category, services]) => {
+                services.forEach(service => {
+                    const option = document.createElement('option');
+                    option.value = service.name;
+                    option.textContent = `${service.name} - $${service.price}`;
+                    serviceSelect.appendChild(option);
+                });
+            });
+        }
+
+        function updatePricingDisplay(servicesByCategory) {
+            loadPricingFromDatabase();
+        }
+
+        // Load pricing from the new pricing_items table
+        async function loadPricingFromDatabase() {
+            try {
+                const response = await fetch(API_BASE + '../admin/api/pricing.php?action=all');
+                const result = await response.json();
+                if (result.success) {
+                    displayPricingItems(result.data);
+                } else {
+                    document.getElementById('pricingGrid').innerHTML = `
+                        <div style="text-align: center; padding: 4rem 2rem; color: var(--taupe); grid-column: 1/-1;">
+                            <i class="fas fa-tag" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.5;"></i>
+                            <h3 style="margin-bottom: 1rem;">Pricing Coming Soon</h3>
+                            <p style="opacity: 0.7;">Contact us directly for current pricing information.</p>
+                        </div>
+                    `;
+                }
+            } catch (error) {
+                console.error('Error loading pricing:', error);
+                document.getElementById('pricingGrid').innerHTML = `
+                    <div style="text-align: center; padding: 4rem 2rem; color: var(--taupe); grid-column: 1/-1;">
+                        <i class="fas fa-exclamation-triangle" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                        <h3 style="margin-bottom: 1rem;">Unable to Load Pricing</h3>
+                        <p style="opacity: 0.7;">Please refresh the page or contact us for pricing information.</p>
+                    </div>
+                `;
+            }
+        }
+
+        function displayPricingItems(pricingItems) {
+            const pricingGrid = document.getElementById('pricingGrid');
+            let html = '';
+
+            // Group by category
+            const grouped = {};
+            pricingItems.forEach(item => {
+                if (!grouped[item.category]) {
+                    grouped[item.category] = [];
+                }
+                grouped[item.category].push(item);
+            });
+
+            // Display each pricing item
+            Object.entries(grouped).forEach(([category, items]) => {
+                items.forEach(item => {
+                    html += `
+                        <div class="pcard">
+                            <div class="pcard-cat">${category}</div>
+                            <div class="pcard-name">${item.service_name}</div>
+                            <p class="pcard-desc">${item.description || 'Professional service tailored to your needs.'}</p>
+                            <div class="pcard-price">${item.price}</div>
+                        </div>
+                    `;
+                });
+            });
+
+            // Add booking CTA card
+            html += `
+                <div class="pcard" style="background:var(--espresso);--pcard-name-c:var(--cream)">
+                    <div class="pcard-cat" style="color:var(--gold-light)">Ready to Book?</div>
+                    <div class="pcard-name" style="color:var(--cream);font-size:1.4rem">Start with
+                        a<br><em>consultation</em></div>
+                    <p class="pcard-desc" style="color:rgba(250,248,245,.45);margin-top:.8rem">A $50 non-refundable
+                        deposit is required to reserve your appointment for color &amp; extension services.</p>
+                    <a href="#booking" class="btn btn-gold" style="margin-top:1.2rem;display:inline-flex"><i
+                            class="far fa-calendar-alt"></i>&nbsp; Book Now</a>
+                </div>
+            `;
+
+            if (html) {
+                pricingGrid.innerHTML = html;
+            } else {
+                pricingGrid.innerHTML = `
+                    <div style="text-align: center; padding: 4rem 2rem; color: var(--taupe); grid-column: 1/-1;">
+                        <i class="fas fa-tag" style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.5;"></i>
+                        <h3 style="margin-bottom: 1rem;">No Pricing Available</h3>
+                        <p style="opacity: 0.7;">Contact us directly for current pricing information.</p>
+                    </div>
+                `;
+            }
+        }
+
+        // Load settings dynamically
+        async function loadSettings() {
+            try {
+                const response = await fetch(API_BASE + 'book_appointment.php?action=settings');
+                const result = await response.json();
+                if (result.success && result.data) {
+                    updateContactInfo(result.data);
+                }
+            } catch (error) {
+                console.error('Error loading settings:', error);
+            }
+        }
+
+        function updateContactInfo(settings) {
+            const pricingNote = document.getElementById('pricingNote');
+            pricingNote.innerHTML = `
+                <p>Questions? <a href="mailto:${settings.contact_email || 'meganessig1@gmail.com'}">${settings.contact_email || 'meganessig1@gmail.com'}</a> &nbsp;·&nbsp; <a
+                        href="tel:${settings.contact_phone || '407-927-1927'}">${settings.contact_phone || '407-927-1927'}</a></p>
+                ${settings.address ? `<p>${settings.address}</p>` : ''}
+            `;
+            
+            // Update pricing description
+            const pricingDesc = document.getElementById('pricingDescription');
+            if (pricingDesc && settings.pricing_description) {
+                pricingDesc.textContent = settings.pricing_description;
+            }
+        }
+
+        // SMOOTH SCROLL
+        document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+            const t = document.querySelector(a.getAttribute('href'));
+            if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }) }
+        }));
+        
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            loadServices();
+            loadPortfolio();
+            loadSettings();
+            
+            // Auto-refresh data every 30 seconds for real-time updates
+            setInterval(() => {
+                loadServices();
+                loadPortfolio();
+                loadSettings();
+            }, 30000);
+            
+            // Refresh data when page becomes visible again (user returns to tab)
+            document.addEventListener('visibilitychange', () => {
+                if (!document.hidden) {
+                    loadServices();
+                    loadPortfolio();
+                    loadSettings();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
